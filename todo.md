@@ -1,3 +1,4 @@
 - [ ] VimLParser の type を NodeType(type) しておく
 - [ ] ファイル名を underscore 繋がりに変更
 - [ ] severity を error, warning, caution, style_problem に変更
+- [ ] traverse(ast, handler) を traverse(ast, on_enter=None, on_leave=None) へ変更
