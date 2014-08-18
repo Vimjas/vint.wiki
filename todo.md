@@ -1,0 +1,2 @@
+- [ ] VimLParser の type を NodeType(type) しておく
+- [ ] ファイル名を underscore 繋がりに変更
