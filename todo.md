@@ -1,3 +1,0 @@
-- [x] VimLParser の type を NodeType(type) しておく
-- [x] ファイル名を underscore 繋がりに変更
-- [ ] traverse(ast, handler) を traverse(ast, on_enter=None, on_leave=None) へ変更
