@@ -38,6 +38,22 @@ See [[Vint linting policy summary]].
 Default: `warning`
 
 
+# Environment
+## Neovim
+
+- CLI:
+	- `--enable-neovim`
+- YAML:
+
+	```yaml
+	cmdargs:
+	  env:
+	    neovim: true
+	``` 
+
+Default: `false`
+
+
 # Violations limit
 ## Violations limit settings
 
