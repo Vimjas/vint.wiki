@@ -104,7 +104,7 @@ Available variables:
 - `reference`
 
 
-## Statistics settins
+## Statistics settings
 
 Print statistic like: `Total violations: 20`.
 
