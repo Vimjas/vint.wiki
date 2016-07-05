@@ -129,6 +129,7 @@ Colorize human-readable output.
 - CLI:
 	- `-c`
 	- `--color`
+        - `--no-color`
 - YAML:
 	- `cmdargs.color`
 
