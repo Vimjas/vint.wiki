@@ -1,3 +1,14 @@
+# Severity definition
+
+Vint has 3 definitions of severity as the following:
+
+| Severity | Description |
+|:---------|:------------|
+| `error` | The detected code can **completely** not work. |
+| `warning` | The detected code can **probably** not work. |
+| `style_problem`| The detected code can work fine, but style problem exists. |
+
+
 # Warning
 
 | Policy name | Description | Source |
