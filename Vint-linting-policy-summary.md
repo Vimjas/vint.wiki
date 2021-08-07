@@ -4,9 +4,9 @@ Vint has 3 definitions of severity as the following:
 
 | Severity | Description |
 |:---------|:------------|
-| `error` | The detected code does **completely** not work. |
-| `warning` | The detected code does **probably** not work. |
-| `style_problem`| The detected code can work fine, but style problem exists. |
+| `error` | The detected code **completely** does not work. |
+| `warning` | The detected code **probably** does not work. |
+| `style_problem`| The detected code can work fine, but there is a style problem. |
 
 
 # Warning
